@@ -1,1 +1,1 @@
-Amubookclub Wiki 페이지입니다.
+AmuBookClub Wiki 페이지입니다.
