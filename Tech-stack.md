@@ -1,4 +1,4 @@
-# 🖥 Front-end
+## 🖥 Front-end
 
 - TypeScript
 - React
@@ -9,7 +9,7 @@
 - Babel
 - npm
 
-# 💾 Back-end
+## 💾 Back-end
 
 - TypeScript
 - Express
@@ -17,12 +17,12 @@
 - MySQL
 - npm
 
-# ☁ Infra
+## ☁ Infra
 
 - Docker
 - Oracle Cloud
 
-# 🔨 Tool
+## 🔨 Tool
 
 - GitHub
 - Slack
